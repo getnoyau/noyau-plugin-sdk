@@ -1,0 +1,35 @@
+{
+  "name": "@noyau/plugin-sdk",
+  "version": "0.1.0",
+  "description": "Write and test Noyau plugins: definePlugin, declarative blocks, testPlugin and the noyau-plugin command.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./blocks": "./blocks.js",
+    "./offline": "./offline.js",
+    "./manifest": "./manifest.js"
+  },
+  "bin": {
+    "noyau-plugin": "bin/noyau-plugin.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.js",
+    "blocks.js",
+    "offline.js",
+    "manifest.js",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/getnoyau/noyau-plugin-sdk.git"
+  },
+  "homepage": "https://github.com/getnoyau/noyau-plugin-sdk#readme"
+}
